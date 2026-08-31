@@ -1,0 +1,1 @@
+"""Riftweld authentication capability harness."""

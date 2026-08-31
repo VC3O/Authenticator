@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Riftweld Authenticator</string>
+    <string name="notification_channel_name">Authentication capability service</string>
+    <string name="notification_channel_description">Maintains the authorized authentication capability connection</string>
+</resources>
